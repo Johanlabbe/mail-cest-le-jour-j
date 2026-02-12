@@ -1,0 +1,79 @@
+<div class="page-wrapper">
+  <header class="header">
+    <img src="assets/images/MozeLogo.svg" alt="MOZE" class="logo" />
+  </header>
+
+  <main class="container">
+    <section class="hero-card">
+      <div class="hero-banner">
+        <h1>C’EST LE JOUR-J</h1>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-image">
+          <img src="assets/woman-working.jpg" alt="Collaboratrice Moze" />
+        </div>
+        <div class="hero-text">
+          <p>
+            L’accès à la plateforme se fait désormais via notre
+            <span class="highlight">FORMULE INDEP+ à 9,90 € / mois.</span>
+          </p>
+          <p>
+            Une solution pensée pour t’aider à <span class="highlight">FACTURER</span> simplement
+            et <span class="highlight">COLLABORER</span> efficacement.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <h1 class="transition-title">
+      Passe à la <span class="green-text">FORMULE INDEP+</span> et continue d’utiliser <span class="green-text">MOZE</span> au quotidien !
+    </h1>
+
+    <section class="pricing-card">
+      <div class="badge-indep">INDEP +</div>
+      <div class="pricing-details">
+        <div class="rocket-icon">
+          <img src="../../assets/images/rocket.png" alt="Rocket icon" />
+        </div>
+        <div class="pricing-info">
+          <h3>9,90€/mois</h3>
+          <ul>
+            <li><span class="bold-green">FACTURATION</span> électronique</li>
+            <li>Utilisation en <span class="bold-green">SOLO</span> ou en <span class="bold-green">COLLABORATIF</span></li>
+            <li>Fonctionnalités <span class="bold-green">ESSENTIELLES</span> incluses</li>
+            <li>Plateforme en <span class="bold-green">ÉVOLUTION</span> continue</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <button class="cta-main" (click)="changePlan()">
+      JE CHANGE MON ABONNEMENT
+    </button>
+
+    <section class="help-section">
+      <div class="help-header">
+        <h1>BESOIN D’UN COUP DE MAIN ?</h1>
+      </div>
+      <div class="help-body">
+        <p>
+          Notre équipe T’ACCOMPAGNE dans cette TRANSITION, alors laisse-nous ton EMAIL pour être RECONTACTÉ !
+        </p>
+        <div class="input-group">
+          <input
+            type="email"
+            [ngModel]="userEmail()"
+            (ngModelChange)="userEmail.set($event)"
+            placeholder="J’inscris ici mon adresse mail"
+          />
+          <button (click)="onSubscribe()">C’est parti !</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>tu ne souhaites plus recevoir nos communications ? <a href="#">Clique ici</a></p>
+    </footer>
+  </main>
+</div>

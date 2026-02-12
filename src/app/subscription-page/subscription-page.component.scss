@@ -1,0 +1,245 @@
+// Variables
+$color-green: #70e096;
+$color-dark-blue: #1e4e63;
+$color-bg: #f5faf6;
+$color-white: #ffffff;
+
+.page-wrapper {
+  background-color: $color-bg;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header {
+  margin-bottom: 30px;
+
+  .logo {
+    height: 40px;
+  }
+}
+
+.container {
+  max-width: 800px;
+  width: 100%;
+  text-align: center;
+}
+
+// Hero Section
+.hero-card {
+  background-color: $color-dark-blue;
+  border-radius: 30px;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 40px;
+
+  .hero-banner {
+    background-color: $color-green;
+    padding: 10px 40px;
+    width: fit-content;
+    transform: rotate(-2deg);
+    margin: 20px 0 0 -10px;
+
+    h1 {
+      margin: 0;
+      font-size: 1.8rem;
+      color: $color-dark-blue;
+      font-weight: 800;
+    }
+  }
+
+  .hero-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 20px;
+
+    .hero-image {
+      flex: 1 1 300px;
+
+      img {
+        width: 100%;
+        border-radius: 15px;
+      }
+    }
+
+    .hero-text {
+      flex: 1 1 300px;
+      color: $color-white;
+      padding: 20px;
+      text-align: left;
+      font-size: 1.1rem;
+      line-height: 1.5;
+
+      .highlight {
+        background-color: $color-green;
+        color: $color-dark-blue;
+        padding: 2px 5px;
+        font-weight: bold;
+      }
+    }
+  }
+}
+
+.transition-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin: 40px 0;
+  color: $color-dark-blue;
+
+  .green-text {
+    color: $color-green;
+  }
+}
+
+// Pricing Card
+.pricing-card {
+  background-color: $color-dark-blue;
+  border-radius: 40px;
+  padding: 40px;
+  color: $color-white;
+  position: relative;
+  max-width: 400px;
+  margin: 0 auto 30px;
+
+  .badge-indep {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-5deg);
+    background-color: $color-green;
+    color: $color-dark-blue;
+    padding: 5px 25px;
+    font-weight: bold;
+    font-size: 1.2rem;
+  }
+
+  .pricing-details {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    .rocket-icon img {
+      width: 80px;
+    }
+
+    .pricing-info {
+      text-align: left;
+
+      h3 {
+        font-size: 2.2rem;
+        margin: 0;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+        font-size: 0.9rem;
+
+        li {
+          margin: 5px 0;
+        }
+      }
+
+      .bold-green {
+        color: $color-green;
+        font-weight: bold;
+      }
+    }
+  }
+}
+
+// CTA
+.cta-main {
+  background-color: $color-green;
+  border: none;
+  border-radius: 50px;
+  padding: 15px 40px;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: $color-dark-blue;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 50px;
+  transition: transform 0.2s;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}
+
+// Help Section
+.help-section {
+  background-color: $color-green;
+  border-radius: 40px;
+  padding: 0 0 30px 0;
+  overflow: hidden;
+
+  .help-header {
+    background-color: #2b91ff; // Couleur bleue du bandeau titre
+    color: $color-white;
+    padding: 10px;
+
+    h1 {
+      font-size: 1.2rem;
+      margin: 0;
+    }
+  }
+
+  .help-body {
+    padding: 20px;
+    color: $color-dark-blue;
+    font-weight: 600;
+
+    .input-group {
+      background: $color-white;
+      border-radius: 50px;
+      display: flex;
+      padding: 5px;
+      margin-top: 20px;
+
+      input {
+        border: none;
+        background: transparent;
+        flex: 1;
+        padding: 10px 20px;
+        outline: none;
+      }
+
+      button {
+        background-color: $color-dark-blue;
+        color: $color-white;
+        border: none;
+        border-radius: 50px;
+        padding: 10px 25px;
+        cursor: pointer;
+      }
+    }
+  }
+}
+
+.footer {
+  margin-top: 30px;
+  font-size: 0.8rem;
+  color: #666;
+
+  a {
+    color: inherit;
+  }
+}
+
+// Responsive adjustments
+@media (max-width: 600px) {
+  .hero-content {
+    flex-direction: column;
+  }
+  .hero-banner h1 {
+    font-size: 1.4rem;
+  }
+  .pricing-details {
+    flex-direction: column;
+    text-align: center;
+  }
+}
